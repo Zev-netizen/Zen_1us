@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>❓ FAQ - Classic Retro Hub</title>
+<style>
+  body {
+    background: #f2f2f2;
+    color: #000;
+    font-family: 'Courier New', monospace;
+    max-width: 700px;
+    margin: 60px auto;
+    padding: 0 20px;
+  }
+  h1 {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 30px;
+  }
+  details {
+    background: #fff;
+    border: 3px solid #000;
+    border-radius: 4px;
+    margin-bottom: 16px;
+    padding: 10px 14px;
+    transition: background 0.3s;
+  }
+  summary {
+    font-weight: bold;
+    cursor: pointer;
+    list-style: none;
+  }
+  details[open] {
+    background: #e6e6e6;
+  }
+  summary::before {
+    content: "▶ ";
+    transition: transform 0.2s;
+  }
+  details[open] summary::before {
+    content: "▼ ";
+  }
+  .a {
+    margin-top: 8px;
+    margin-left: 16px;
+  }
+  .btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 24px;
+    background: #ccc;
+    border: 3px solid #000;
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+  }
+  .btn:hover {
+    background: #999;
+  }
+</style>
+</head>
+<body>
+  <h1>❓ FAQ</h1>
+
+  <details>
+    <summary>What is Classic Retro Hub?</summary>
+    <div class="a">A web arcade collection of simple, nostalgic games built with pure HTML, CSS, and JavaScript — inline only.</div>
+  </details>
+
+  <details>
+    <summary>Which games are available?</summary>
+    <div class="a">Currently: 🕊️ Flappy Bird, 🐍 Snake, 🔢 2048, and 🏓 Pong. More classic titles are in development!</div>
+  </details>
+
+  <details>
+    <summary>What coding languages are used?</summary>
+    <div class="a">All games use HTML5 Canvas for visuals, JavaScript for game logic, and inline CSS for styling — no external libraries or frameworks.</div>
+  </details>
+
+  <details>
+    <summary>Is it offline playable?</summary>
+    <div class="a">Yes — everything is self-contained. Once loaded, you can play offline with no internet connection needed.</div>
+  </details>
+
+  <details>
+    <summary>Who created Classic Retro Hub?</summary>
+    <div class="a">Credits go to: Abhimanyu Poudel, Genious Lamsal, Kiran Koirala, and Purna Bahadur Rana. 🎮</div>
+  </details>
+
+  <details>
+    <summary>Can I add my own games?</summary>
+    <div class="a">Yes! Just create a new HTML file using the same structure and link it from <code>index.html</code>.</div>
+  </details>
+
+  <details>
+    <summary>How are high scores saved?</summary>
+    <div class="a">High scores are stored locally in your browser using <code>localStorage</code>, so they stay even after refreshing — until browser data is cleared.</div>
+  </details>
+
+  <details>
+    <summary>What do the difficulty levels change?</summary>
+    <div class="a">Each difficulty adjusts game speed or randomness — for example, in Snake it changes movement speed, and in Pong it affects ball velocity.</div>
+  </details>
+
+  <details>
+    <summary>Does this work on mobile devices?</summary>
+    <div class="a">No,sorry for the inconvinience.But,  Mobile-friendly touch controls may be added later.</div>
+  </details>
+
+  <details>
+    <summary>Is this project open source?</summary>
+    <div class="a">Yes — you can freely edit, remix, or share it. It’s meant for learning, nostalgia, and fun!</div>
+  </details>
+
+  <div style="text-align:center">
+    <a class="btn" href="index.html">Back to Hub</a>
+  </div>
+</body>
+</html>
